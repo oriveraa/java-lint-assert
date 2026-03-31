@@ -12,7 +12,7 @@
     <name>Java Lint Assert Core</name>
 
     <properties>
-        <version.asm>7.0</version.asm>
+        <version.asm>9.7</version.asm>
     </properties>
 
     <dependencies>
@@ -51,7 +51,7 @@
         <dependency>
             <groupId>org.apache.maven.surefire</groupId>
             <artifactId>surefire-testng</artifactId>
-            <version>2.19.1</version>
+            <version>3.2.5</version>
         </dependency>
         <dependency>
             <groupId>com.github.jpmorganchase.lint-assert</groupId>
@@ -67,19 +67,6 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>${maven-surefire-plugin.version}</version>
-                <!-- for version prior to 2.22.0 to support JUnit5-->
-                <dependencies>
-                    <dependency>
-                        <groupId>org.junit.platform</groupId>
-                        <artifactId>junit-platform-surefire-provider</artifactId>
-                        <version>1.1.0</version>
-                    </dependency>
-                    <dependency>
-                        <groupId>org.junit.jupiter</groupId>
-                        <artifactId>junit-jupiter-engine</artifactId>
-                        <version>${version.junit5}</version>
-                    </dependency>
-                </dependencies>
             </plugin>
         </plugins>
     </build>

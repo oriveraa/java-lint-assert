@@ -29,18 +29,17 @@
 
 		<revision>1.0.1</revision>
 
-        <maven.compiler.target>1.8</maven.compiler.target>
-        <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <maven.compiler.source>21</maven.compiler.source>
 
-		<maven-surefire-plugin.version>2.19.1</maven-surefire-plugin.version>
-		<maven-mojo-plugin.version>3.6.0</maven-mojo-plugin.version>
-		<maven-surefire-plugin.version>2.19.1</maven-surefire-plugin.version>
+		<maven-surefire-plugin.version>3.2.5</maven-surefire-plugin.version>
+		<maven-mojo-plugin.version>3.9.0</maven-mojo-plugin.version>
 
-		<version.junit5>5.7.0</version.junit5>
-		<version.junit4>4.13.1</version.junit4>
-		<version.testng>6.9.10</version.testng>
-		<version.mockito>3.1.0</version.mockito>
-		<version.assertj>3.18.1</version.assertj>
+		<version.junit5>5.10.2</version.junit5>
+		<version.junit4>4.13.2</version.junit4>
+		<version.testng>7.9.0</version.testng>
+		<version.mockito>5.11.0</version.mockito>
+		<version.assertj>3.25.3</version.assertj>
     </properties>
 
 	<dependencyManagement>
@@ -127,15 +126,15 @@
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-compiler-plugin</artifactId>
-				<version>3.5.1</version>
+				<version>3.13.0</version>
 				<configuration>
-					<source>1.8</source>
-					<target>1.8</target>
+					<source>21</source>
+					<target>21</target>
 				</configuration>
 			</plugin>
 			<plugin>
 				<artifactId>maven-deploy-plugin</artifactId>
-				<version>2.8.2</version>
+				<version>3.1.1</version>
 				<executions>
 					<execution>
 						<id>default-deploy</id>
@@ -178,12 +177,12 @@
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-javadoc-plugin</artifactId>
-				<version>2.10.4</version>
+				<version>3.6.3</version>
 				<configuration>
 					<failOnError>false</failOnError>
 					<linksource>true</linksource>
 					<show>protected</show>
-					<source>1.8</source>
+					<source>21</source>
 				</configuration>
 				<executions>
 					<execution>
@@ -197,7 +196,7 @@
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-source-plugin</artifactId>
-				<version>3.0.1</version>
+				<version>3.3.0</version>
 				<executions>
 					<execution>
 						<id>attach-sources</id>
@@ -239,10 +238,10 @@
 					<plugin>
 						<groupId>org.apache.maven.plugins</groupId>
 						<artifactId>maven-compiler-plugin</artifactId>
-						<version>3.5.1</version>
+						<version>3.13.0</version>
 						<configuration>
-							<source>1.8</source>
-							<target>1.8</target>
+							<source>21</source>
+							<target>21</target>
 						</configuration>
 					</plugin>
 				</plugins>
